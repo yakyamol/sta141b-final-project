@@ -14,7 +14,7 @@ This project investigates reported crime in Chicago between 2023 and 2025 throug
 
 ## Data Source
 
-[City of Chicago — Crimes 2001 to Present](https://data.cityofchicago.org/Public-Safety/Crimes-2001-to-Present/ijzp-q8t2)
+[City of Chicago — Crimes 2001 to Present]([https://data.cityofchicago.org/Public-Safety/Crimes-2001-to-Present/ijzp-q8t2](https://catalog.data.gov/dataset/crimes-2001-to-present?))
 
 The analysis is restricted to crime records from 2023 through 2025.
 
